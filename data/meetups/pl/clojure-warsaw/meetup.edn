@@ -6,4 +6,6 @@
  :format      :in-person
  :frequency   "Bi-monthly"
  :description "Every two months in Warsaw: about an hour of talks followed by discussion and a couple of hours of informal socialising."
- :links       ["https://clojure-warsaw.github.io/"]}
+ :links       ["https://clojure-warsaw.github.io/"]
+ :venue       {:name    "Perliczka Praska"
+               :address "Okrzei 26, Warsaw"}}

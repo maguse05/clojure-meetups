@@ -63,6 +63,7 @@
    [:span.footer-card__title "Newsletter"]
    [:p "Get new meetups and events in your inbox. No spam."]
    (notice "subscribed" :success "Thanks for subscribing!")
+      [:p#newsletter-error.notice.notice--error {:role "alert" :hidden true}]
    [:form.newsletter {:method "post" :action action}
     (hidden-fields fields)
     (honeypot-field honeypot)
@@ -113,7 +114,7 @@
       (footer site)
       (when leaflet?
         [:script {:src (str leaflet-cdn "/leaflet.js") :integrity (:js leaflet-integrity) :crossorigin ""}])
-      (for [src (cons "/js/notices.js" scripts)]
+      (for [src (concat ["/js/notices.js" "/js/newsletter.js"] scripts)]
         [:script {:src (helpers/url src)}])]])))
 
 (defn not-found [opts]
